@@ -1,4 +1,4 @@
-# Wardrobe Outfit Recommender — App Design
+# WearAway — App Design
 
 ## Screens
 
